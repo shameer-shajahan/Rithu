@@ -1,0 +1,8 @@
+# Original full-size media (the site uses the smaller copies in assets/)
+/IMG_*.JPG
+/IMG_*.jpg
+/IMG_*.mov
+/IMG_*.MOV
+/rithu.MOV
+
+.DS_Store
